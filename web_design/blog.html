@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mindspace | Blog</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --blue: #8ecbea;
+    --sage: #a8cbb1;
+    --green: #6cb6a5;
+    --offwhite: #f9f9f9;
+    --warm: #f2ede7;
+}
+
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    background: var(--offwhite);
+    color: #2f2f2f;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 26px 48px;
+    background: linear-gradient(90deg, var(--blue), var(--sage));
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+    color: white;
+}
+
+.nav-right {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-right input,
+.nav-right select {
+    padding: 10px 18px;
+    border-radius: 30px;
+    border: none;
+    font-family: 'Nunito', sans-serif;
+}
+
+/* HERO */
+.blog-hero {
+    padding: 120px 40px;
+    background: linear-gradient(180deg, var(--warm), #fff);
+    text-align: center;
+}
+
+.blog-hero h1 {
+    font-size: 56px;
+    margin-bottom: 24px;
+}
+
+.blog-hero p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* SECTIONS */
+section {
+    padding: 120px 40px;
+}
+
+.section-inner {
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    font-size: 36px;
+    color: var(--green);
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* CONTENT CARD */
+.content-card {
+    background: white;
+    border-radius: 26px;
+    padding: 60px;
+    margin-bottom: 80px;
+    box-shadow: 0 14px 36px rgba(0,0,0,0.05);
+}
+
+.content-card img {
+    width: 100%;
+    max-width: 800px;
+    display: block;
+    margin: 40px auto 0;
+    border-radius: 22px;
+}
+
+/* COMMENTS */
+.comments {
+    background: white;
+    border-radius: 26px;
+    padding: 60px;
+    box-shadow: 0 14px 36px rgba(0,0,0,0.05);
+}
+
+.comment {
+    margin-bottom: 40px;
+}
+
+.comment strong {
+    color: var(--green);
+}
+
+/* VIDEO */
+.video-wrapper {
+    margin-top: 30px;
+}
+
+.video-wrapper iframe {
+    width: 100%;
+    height: 315px;
+    border-radius: 18px;
+}
+
+/* FOOTER – SAME AS HOME */
+footer {
+    background: #6cb6a5;
+    color: white;
+    padding: 90px 40px 50px;
+}
+
+.footer-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+}
+
+.footer-grid h4 {
+    margin-bottom: 18px;
+    font-size: 18px;
+}
+
+.footer-grid p {
+    margin: 0 0 12px;
+    font-size: 15px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+    font-size: 20px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 70px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+    .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .illustration img {
+        margin: 60px auto 0;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Mindspace</div>
+    <div class="nav-right">
+        <input type="search" placeholder="Search">
+        <select id="menu">
+            <option value="">Menu</option>
+            <option value="index.html">Home</option>
+            <option value="about.html">About</option>
+            <option value="gallery.html">Gallery</option>
+            <option value="blog.html" selected>Blog</option>
+        </select>
+    </div>
+</header>
+
+<section class="blog-hero">
+    <h1>Mindspace Blog & Resources</h1>
+    <p>
+        The Mindspace Blog is a supportive and reflective space designed to help users
+        better understand mental health, emotional wellbeing, and self-care. Through
+        educational content, practical guidance, and shared experiences, the blog aims
+        to reassure users that they are not alone in how they feel.
+    </p>
+    <p>
+        By combining blog reflections with trusted resources, Mindspace encourages users
+        to learn at their own pace, feel empowered to seek support, and build healthier
+        coping strategies for everyday life challenges.
+    </p>
+</section>
+
+<section>
+<div class="section-inner">
+
+    <div class="content-card">
+        <h2>Why talking about mental health matters</h2>
+        <p>
+            Talking openly about mental health helps break down stigma and misconceptions.
+            When people share experiences, it creates understanding, empathy, and a sense
+            of connection. These conversations remind individuals that their feelings are
+            valid and that support is available.
+        </p>
+        <p>
+            Encouraging discussion around mental wellbeing also makes it easier for people
+            to recognise when they may need help and to seek it without fear or shame.
+        </p>
+        <!-- Image sourced from Unsplash: Photographer Name - Hoi An Photographer -->
+        <img src="assets/talking.jpg" alt="People talking about mental health">
+    </div>
+
+    <div class="content-card">
+        <h2>Understanding stress</h2>
+        <p>
+            Stress is a natural response to pressure, but when it becomes overwhelming or
+            constant, it can negatively impact mental and physical health. Common sources
+            of stress include work, studies, relationships, and life changes.
+        </p>
+        <p>
+            Learning how to recognise stress and manage it effectively can improve focus,
+            emotional balance, and overall wellbeing.
+        </p>
+        <p><strong>Please check out this video</strong> for helpful stress-management tools.</p>
+
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/Rl5Y9Eem3tc"
+                    title="Stress Management Tools"
+                    frameborder="0"
+                    allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <div class="content-card">
+        <h2>Self-care basics</h2>
+        <p>
+            Self-care involves taking intentional actions to protect your mental,
+            emotional, and physical wellbeing. It helps prevent burnout and supports
+            long-term mental health.
+        </p>
+        <p>
+            Even small self-care habits, when practiced regularly, can make a meaningful
+            difference in how you feel day-to-day.
+        </p>
+        <p><strong>Please check out this video</strong> for simple self-care ideas.</p>
+
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/u_eQYwT1ANA"
+                    title="Self-care Basics"
+                    frameborder="0"
+                    allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <div class="content-card">
+        <h2>Helpful resources & support</h2>
+        <p>
+            Accessing reliable resources can help individuals better understand their
+            mental health and feel more confident when seeking support. Mindspace
+            provides guidance that is clear, calm, and easy to understand.
+        </p>
+        <p>
+            If you feel overwhelmed, reaching out to professionals, trusted organisations,
+            or support networks can make a significant difference.
+        </p>
+        <!-- Image sourced from Unsplash: Photographer Name - Ali Colak -->
+        <img src="assets/help.jpg" alt="Mental health support resources">
+    </div>
+
+    <div class="comments">
+        <h2>User thoughts & responses</h2>
+
+        <div class="comment">
+            <strong>User:</strong>
+            <p>
+                Reading this blog makes me feel less alone. It helps knowing that
+                stress and anxiety are common experiences.
+            </p>
+        </div>
+
+        <div class="comment">
+            <strong>Mindspace:</strong>
+            <p>
+                Thank you for sharing. You are not alone, and taking time to reflect
+                is an important step toward wellbeing.
+            </p>
+        </div>
+
+        <div class="comment">
+            <strong>User:</strong>
+            <p>
+                The self-care tips are really helpful. I’ve started setting small
+                boundaries and it’s made a difference.
+            </p>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h4>Legal information</h4>
+            <p>Privacy policy</p>
+            <p>Cookie policy</p>
+            <p>Terms and conditions</p>
+        </div>
+
+        <div>
+            <h4>Contact us</h4>
+            <p>Contact details</p>
+            <p>Support lines</p>
+            <p>Media enquiries</p>
+        </div>
+
+        <div>
+            <h4>Working with us</h4>
+            <p>Careers</p>
+            <p>Volunteering</p>
+        </div>
+
+        <div>
+            <h4>Accessibility</h4>
+            <p>Accessibility statement</p>
+            <div class="footer-socials">
+                <span>f</span>
+                <span>◎</span>
+                <span>♪</span>
+                <span>▶</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Mindspace · Designed for wellbeing and clarity
+    </div>
+</footer>
+
+<script>
+document.getElementById("menu").addEventListener("change", function () {
+    if (this.value) {
+        window.location.href = this.value;
+    }
+});
+</script>
+
+</body>
+</html>

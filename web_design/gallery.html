@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gallery | Mindspace</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --blue: #8ecbea;
+    --sage: #a8cbb1;
+    --green: #6cb6a5;
+    --offwhite: #f9f9f9;
+    --warm: #f2ede7;
+}
+
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    background: var(--offwhite);
+    color: #2f2f2f;
+}
+
+/* HEADER – SAME AS HOME */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 26px 48px;
+    background: linear-gradient(90deg, var(--blue), var(--sage));
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+    color: white;
+}
+
+.nav-right {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-right input,
+.nav-right select {
+    padding: 10px 18px;
+    border-radius: 30px;
+    border: none;
+    font-family: 'Nunito', sans-serif;
+}
+
+/* HERO */
+.gallery-hero {
+    background: linear-gradient(180deg, var(--warm), #ffffff);
+    padding: 120px 40px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.gallery-hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.gallery-hero p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* FEATURE STRIP */
+.feature-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 60px;
+}
+
+.feature {
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+}
+
+.feature h3 {
+    margin-bottom: 10px;
+    color: var(--green);
+}
+
+.feature p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* NEW WELLBEING SECTION */
+.wellbeing-info {
+    max-width: 900px;
+    margin: 100px auto 40px;
+    padding: 0 40px;
+    text-align: center;
+}
+
+.wellbeing-info h2 {
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
+.wellbeing-info p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* GALLERY GRID */
+.gallery {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.gallery-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+    transition: transform 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-6px);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.gallery-text {
+    padding: 24px;
+}
+
+.gallery-text h3 {
+    margin-bottom: 10px;
+    color: var(--green);
+}
+
+.gallery-text p {
+    font-size: 15px;
+    color: #666;
+}
+
+/* FOOTER – MATCHES IMAGE */
+footer {
+    background: #6cb6a5;
+    color: white;
+    padding: 90px 40px 50px;
+}
+
+.footer-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+}
+
+.footer-grid h4 {
+    margin-bottom: 18px;
+    font-size: 18px;
+}
+
+.footer-grid p {
+    margin: 0 0 12px;
+    font-size: 15px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+    font-size: 20px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 70px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+    .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .illustration img {
+        margin: 60px auto 0;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Mindspace</div>
+    <div class="nav-right">
+        <input type="search" placeholder="Search">
+        <select id="menu">
+            <option value="">Menu</option>
+            <option value="index.html">Home</option>
+            <option value="about.html">About</option>
+            <option value="gallery.html" selected>Gallery</option>
+            <option value="blog.html">Blog</option>
+        </select>
+    </div>
+</header>
+
+<section class="gallery-hero">
+    <div class="hero-content">
+        <h1>Visual Wellbeing</h1>
+        <p>
+            Visual wellbeing explores how what we see can influence how we feel.
+            Calm imagery, gentle colours, and balanced compositions can reduce stress,
+            support emotional clarity, and create a sense of safety.
+        </p>
+
+        <div class="feature-strip">
+            <div class="feature">
+                <h3>Calm environments</h3>
+                <p>Peaceful spaces reduce sensory overload and promote relaxation.</p>
+            </div>
+            <div class="feature">
+                <h3>Soft colours</h3>
+                <p>Muted tones are easier on the eyes and emotionally grounding.</p>
+            </div>
+            <div class="feature">
+                <h3>Natural balance</h3>
+                <p>Balanced visuals support stability and mental clarity.</p>
+            </div>
+            <div class="feature">
+                <h3>Gentle focus</h3>
+                <p>Simple imagery encourages mindfulness without pressure.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="wellbeing-info">
+    <h2>Why does visual wellbeing help with mental health and wellbeing?</h2>
+    <p>
+        Visual wellbeing plays an important role in how we feel, think, and respond
+        to the world around us. Exposure to natural light, greenery, balanced colours,
+        and calm imagery can help reduce stress, mental fatigue, and anxiety.
+        <br><br>
+        Clear and gentle visual environments support emotional regulation by creating
+        a sense of safety, allowing the brain to relax and focus more easily.
+        This can enhance mood, improve concentration, and support a positive mental
+        state.
+        <br><br>
+        The images below reflect these principles by showcasing calm spaces, natural
+        elements, and gentle compositions the kind of environments Mindspace aims
+        to promote, avoiding harsh or overwhelming visuals that can negatively impact
+        wellbeing.
+    </p>
+</section>
+
+<section class="gallery">
+    <div class="gallery-card">
+        <!-- Image sourced from Unsplash: Photographer Name - Andreas Weilguny -->
+        <img src="assets/grounding.jpg" alt="Soft green landscape">
+        <div class="gallery-text">
+            <h3>Grounding</h3>
+            <p>Moments that help you feel steady and present.</p>
+        </div>
+    </div>
+
+    <div class="gallery-card">
+        <!-- Image sourced from Unsplash: Photographer Name - Zach Reiner -->
+        <img src="assets/light.jpg" alt="Natural sunlight indoors">
+        <div class="gallery-text">
+            <h3>Light</h3>
+            <p>Small warmth can shift perspective.</p>
+        </div>
+    </div>
+
+    <div class="gallery-card">
+        <!-- Image sourced from Unsplash: Photographer Name - Amber Kipp -->
+        <img src="assets/safety.jpg" alt="Minimal calm interior">
+        <div class="gallery-text">
+            <h3>Safety</h3>
+            <p>Spaces that feel quiet and welcoming.</p>
+        </div>
+    </div>
+
+    <div class="gallery-card">
+        
+        <img src="assets/perspective.jpg" alt="Open sky">
+        <!-- Image sourced from Unsplash: Photographer Name - Benjamin Davies -->
+        <div class="gallery-text">
+            <h3>Perspective</h3>
+            <p>Looking up can help thoughts feel lighter.</p>
+        </div>
+    </div>
+
+    <div class="gallery-card">
+        <!-- Image sourced from Unsplash: Photographer Name - yucar studios -->
+        <img src="assets/flow.jpg" alt="Calm ocean">
+        <div class="gallery-text">
+            <h3>Flow</h3>
+            <p>Letting things move without resistance.</p>
+        </div>
+    </div>
+
+    <div class="gallery-card">
+        <!-- Image sourced from Unsplash: Photographer Name - Ivan Samudra -->
+        <img src="assets/growth.jpg" alt="Close-up leaves">
+        <div class="gallery-text">
+            <h3>Growth</h3>
+            <p>Progress doesn’t need to be loud to matter.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h4>Legal information</h4>
+            <p>Privacy policy</p>
+            <p>Cookie policy</p>
+            <p>Terms and conditions</p>
+        </div>
+
+        <div>
+            <h4>Contact us</h4>
+            <p>Contact details</p>
+            <p>Support lines</p>
+            <p>Media enquiries</p>
+        </div>
+
+        <div>
+            <h4>Working with us</h4>
+            <p>Careers</p>
+            <p>Volunteering</p>
+        </div>
+
+        <div>
+            <h4>Accessibility</h4>
+            <p>Accessibility statement</p>
+            <div class="footer-socials">
+                <span>f</span>
+                <span>◎</span>
+                <span>♪</span>
+                <span>▶</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Mindspace · Designed for wellbeing and clarity
+    </div>
+</footer>
+
+<script>
+document.getElementById("menu").addEventListener("change", function () {
+    if (this.value) {
+        window.location.href = this.value;
+    }
+});
+</script>
+
+</body>
+</html>
